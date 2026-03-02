@@ -1,4 +1,4 @@
-package it.unibo.pokedex.model.i18n;
+package it.unibo.pokedex.model.core.i18n;
 
 /**
  * Provides all currently supported keys of localization.
